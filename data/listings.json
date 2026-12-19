@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T10:25:57.354272",
+  "fetched_at": "2026-12-19T18:00:00.305259",
   "results": [
     {
       "bike_name": "Commencal Meta HT",
@@ -50,7 +50,20 @@
       "sources": {
         "craigslist": [],
         "pinkbike": [],
-        "offerup": []
+        "offerup": [
+          {
+            "title": "Giant fathom hardtail mountain bike",
+            "url": "https://offerup.com/item/detail/eb53c29d-0de8-32f7-8554-5de556f88885",
+            "price": "$699",
+            "img": "https://images.offerup.com/MidMtA0WKzzy8muVmxyA9j3eO0M=/482x250/a22a/a22af6af92724b588c304e767d301bc2.jpg"
+          },
+          {
+            "title": "Giant Fathom 2 - Hardtail Mountain Bike",
+            "url": "https://offerup.com/item/detail/dbba4d36-1583-3427-b1f6-3964453fe8a6",
+            "price": "$700",
+            "img": "https://images.offerup.com/pTWEeTlBE_cSuwT_FRc2yrsAsOY=/333x250/f257/f25710a0b1dc4d8ca2765f2f0bf80c03.jpg"
+          }
+        ]
       }
     },
     {
